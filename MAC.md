@@ -1,6 +1,6 @@
 ## MAC帧格式
 
-![image-20210714104651444](#image-20210714104651444)(/home/zhoushuai/.config/Typora/typora-user-images/image-20210714104651444.png)
+![image-20210714104651444](https://github.com/esp-zhoushuai/img_Zigbee/blob/master/mac/image-20210714104651444.png)
 
 | Octets  | 1/2                             | 0/1             | 0/2                                       | 0/2/8                                       | 0/2           | 0/2/8          | variable                  | variable                  | variable                    | variable      | 2/4  |
 | ------- | ------------------------------- | --------------- | ----------------------------------------- | ------------------------------------------- | ------------- | -------------- | ------------------------- | ------------------------- | --------------------------- | ------------- | ---- |
@@ -25,7 +25,7 @@
 | 110   | Fragment of Frak |
 | 111   | Extended         |
 
-![image-20210712164044991](#image-20210712164044991)(/home/zhoushuai/.config/Typora/typora-user-images/image-20210712164044991.png)
+![mac-Values_of_the_Frame_Type_field](https://github.com/esp-zhoushuai/img_Zigbee/blob/master/mac/image-20210712164044991.png)
 
 
 
